@@ -12,7 +12,9 @@ services:
 
   flask:
     # image: "maomao/flask:1.0"
-    build: .
+    build:
+      context: .
+      network: host
     container_name: flask
     env_file:
       - flask.env
